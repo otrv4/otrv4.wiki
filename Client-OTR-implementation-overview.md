@@ -2,28 +2,20 @@ This page tries to give a rough overview of the OTR implementation and version f
 It's meant to help debugging of OTR problems. Hopefully it shows soon OTRv4 implementations as well.
 See also the [otr.im client list](https://otr.im/clients.html) or the [wikipedia otr client list](https://en.wikipedia.org/wiki/Off-the-Record_Messaging#Client_support) for available clients.
 
-# Multi-platform
-
-## [Gajim ](https://gajim.org/)
-
-- [gotr plugin](https://dev.gajim.org/gajim/gajim-plugins/wikis/OffTheRecordPlugin) is based on the [pure python otr (potr) lib](https://github.com/python-otr/pure-python-otr), which only supports OTRv2 in latest release (for more details see weechat-otr notes)
-
-# Linux
-
-## [irssi-otr](https://github.com/cryptodotis/irssi-otr)
-
-- Based on [libotr](https://github.com/off-the-record/libotr), supports OTRv3 in latest release
-
+# Clients
 
 | Client | OTR implementation | Etc | 
 | ------------- | ------------- | ----- |
 | [Chatsecure](https://github.com/guardianproject/chatsecureandroid) | otr4j |  |
 | [bitlbee-otr](https://wiki.bitlbee.org/bitlbee-otr) | libotr | |
 | [Conversations](https://github.com/siacs/Conversations) | otr4j (?) | |
+| [Gajim ](https://gajim.org/) [gotr plugin](https://dev.gajim.org/gajim/gajim-plugins/wikis/OffTheRecordPlugin) | potr | |
+| [Irssi-otr Plugin](https://github.com/cryptodotis/irssi-otr) | libotr | [Should get merged into core soon](https://github.com/irssi/irssi/issues/196) |
 | [Profanity](http://www.profanity.im/otr.html) | libotr | | 
 | [weechat-otr](https://github.com/mmb/weechat-otr) | potr | |
 | [Zom for Android](https://github.com/zom/zom-android) | otr4j | [UX-focused Fork of Chatsecure](https://chatsecure.org/blog/chatsecure-conversations-zom/) |
 
+# OTR libraries
 
 | Library | OTR Versions | Etc |
 | ------------- | ------------- | ---- |
