@@ -6,6 +6,7 @@ See also the [otr.im client list](https://otr.im/clients.html), [otr.cypherpunks
 
 | Client | Plugin | OTR implementation | Etc | 
 | ------ | ------ | ---------------- | ----- |
+| [Adium](https://adium.im) | native | ??? | Doesn't support SMP |
 | [Chatsecure](https://github.com/guardianproject/chatsecureandroid) | native | otr4j |  |
 | [Bitlbee](https://www.bitlbee.org) | [bitlbee-otr](https://wiki.bitlbee.org/bitlbee-otr) | libotr | |
 | [Conversations](https://github.com/siacs/Conversations) | native | otr4j (?) | |
