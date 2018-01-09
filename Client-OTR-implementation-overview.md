@@ -4,17 +4,18 @@ See also the [otr.im client list](https://otr.im/clients.html), [otr.cypherpunks
 
 # Clients
 
-| Client | OTR implementation | Etc | 
-| ------------- | ------------- | ----- |
-| [Chatsecure](https://github.com/guardianproject/chatsecureandroid) | otr4j |  |
-| [bitlbee-otr](https://wiki.bitlbee.org/bitlbee-otr) | libotr | |
-| [Conversations](https://github.com/siacs/Conversations) | otr4j (?) | |
-| [CoyIM](https://coy.im/) | otr3-go | |
-| [Gajim ](https://gajim.org/) [gotr plugin](https://dev.gajim.org/gajim/gajim-plugins/wikis/OffTheRecordPlugin) | potr | |
-| [Irssi-otr Plugin](https://github.com/cryptodotis/irssi-otr) | libotr | [Should get merged into core soon](https://github.com/irssi/irssi/issues/196) |
-| [Profanity](http://www.profanity.im/otr.html) | libotr | | 
-| [weechat-otr](https://github.com/mmb/weechat-otr) | potr | |
-| [Zom for Android](https://github.com/zom/zom-android) | otr4j | [UX-focused Fork of Chatsecure](https://chatsecure.org/blog/chatsecure-conversations-zom/) |
+| Client | Plugin | OTR implementation | Etc | 
+| ------ | ------ | ---------------- | ----- |
+| [Chatsecure](https://github.com/guardianproject/chatsecureandroid) | native | otr4j |  |
+| [Bitlbee](https://www.bitlbee.org) | [bitlbee-otr](https://wiki.bitlbee.org/bitlbee-otr) | libotr | |
+| [Conversations](https://github.com/siacs/Conversations) | native | otr4j (?) | |
+| [CoyIM](https://coy.im/) | native | otr3-go | |
+| [Gajim ](https://gajim.org/) | [gotr plugin](https://dev.gajim.org/gajim/gajim-plugins/wikis/OffTheRecordPlugin) | potr | |
+| [Irssi](https://irssi.org/) | [Irssi-otr Plugin](https://github.com/cryptodotis/irssi-otr) | libotr | [Should get merged into core soon](https://github.com/irssi/irssi/issues/196) |
+| [Pidgin](https://www.pidgin.im/) | [Pidgin OTR plugin](https://bugs.otr.im/plugins/pidgin-otr) | libotr |
+| [Profanity](http://www.profanity.im/otr.html) | native | libotr | | 
+| [Weechat](https://weechat.org/) | [weechat-otr](https://github.com/mmb/weechat-otr) | potr | |
+| [Zom for Android](https://github.com/zom/zom-android) | native | otr4j | [UX-focused Fork of Chatsecure](https://chatsecure.org/blog/chatsecure-conversations-zom/) |
 
 # OTR libraries
 
