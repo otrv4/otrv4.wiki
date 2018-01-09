@@ -9,6 +9,7 @@ See also the [otr.im client list](https://otr.im/clients.html) or the [wikipedia
 | [Chatsecure](https://github.com/guardianproject/chatsecureandroid) | otr4j |  |
 | [bitlbee-otr](https://wiki.bitlbee.org/bitlbee-otr) | libotr | |
 | [Conversations](https://github.com/siacs/Conversations) | otr4j (?) | |
+| [CoyIM](https://coy.im/) | otr3-go | |
 | [Gajim ](https://gajim.org/) [gotr plugin](https://dev.gajim.org/gajim/gajim-plugins/wikis/OffTheRecordPlugin) | potr | |
 | [Irssi-otr Plugin](https://github.com/cryptodotis/irssi-otr) | libotr | [Should get merged into core soon](https://github.com/irssi/irssi/issues/196) |
 | [Profanity](http://www.profanity.im/otr.html) | libotr | | 
@@ -17,7 +18,9 @@ See also the [otr.im client list](https://otr.im/clients.html) or the [wikipedia
 
 # OTR libraries
 
-| Library | OTR Versions | Etc |
-| ------------- | ------------- | ---- |
-| [otr4j](https://github.com/otr4j/otr4j) | up to OTRv3 |
+| Library | Language | OTR Versions | Etc |
+| --------| -------- | ------------ | --- |
+| [libotr](https://otr.cypherpunks.ca/index.php#downloads) | C | libotr>=v3.2.x: OTRv2, libotr>3.2.x: OTRv3 | [Github mirror](https://github.com/off-the-record/libotr) |
+| [otr3-go](https://github.com/coyim/otr3) | up to OTRv3 | "Implements feature parity with libotr 4.1.0." |
+| [otr4j](https://github.com/otr4j/otr4j) | up to OTRv3 | |
 | [pure python otr (potr)](https://github.com/python-otr/pure-python-otr) | OTRv2 | [potr CHANGELOG](https://github.com/python-otr/pure-python-otr/blob/master/CHANGELOG#L11) talks about `work towards supporting OTRv3. no instance tag support yet`. [Issue for implementing OTRv3 instance tags shows no progress since 5 years](https://github.com/python-otr/pure-python-otr/issues/28). |
