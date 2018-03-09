@@ -15,14 +15,9 @@ Here some papers and links describing OTR:
 * [The protocol description for version 2](https://otr.cypherpunks.ca/Protocol-v2-3.1.0.html)
 * [A User Study of Off-the-Record Messaging](http://www.cypherpunks.ca/~iang/pubs/otr_userstudy.pdf) by Ryan Stedman, Kayo Yoshida and Ian Goldberg
 * [Improved User Authentication in Off-The-Record Messaging](http://www.cypherpunks.ca/~iang/pubs/impauth.pdf) by Chris Alexander and Ian Goldberg
-* [Off-the-Record Communication,
-or, Why Not To Use PGP]
+* [Off-the-Record Communication, or, Why Not To Use PGP](https://otr.cypherpunks.ca/otr-wpes.pdf) by Nikita Borisov, Ian Goldberg and Eric Brewer
+* [Off-the-Record Communication, or, Why Not to Use PGP -presentation-](https://otr.cypherpunks.ca/otr-wpes-present.pdf)
 
-
-Our WPES 2004 paper
-Our WPES presentation (Powerpoint)
-Our WPES presentation (PDF)
-Our CodeCon presentation (PDF)
 
 ## The team
 
