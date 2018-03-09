@@ -1,3 +1,3 @@
 # OTRv4 Wiki
 
-This is where the team will keep notes.
+A place where the team keeps notes.
