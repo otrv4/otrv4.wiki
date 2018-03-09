@@ -6,6 +6,24 @@ This is the place where the team keeps notes.
 
 ## What is OTRv4
 
+OTRv4 is the version 4 of the OTR protocol. OTR cryptographic protocol that provides encryption for instant messaging conversations.
+
+Here some papers and links describing OTR:
+
+* [The official website](https://otr.cypherpunks.ca/)
+* [The protocol description for version 3](https://otr.cypherpunks.ca/Protocol-v3-4.1.1.html)
+* [The protocol description for version 2](https://otr.cypherpunks.ca/Protocol-v2-3.1.0.html)
+* [A User Study of Off-the-Record Messaging](http://www.cypherpunks.ca/~iang/pubs/otr_userstudy.pdf) by Ryan Stedman, Kayo Yoshida and Ian Goldberg
+* [Improved User Authentication in Off-The-Record Messaging](http://www.cypherpunks.ca/~iang/pubs/impauth.pdf) by Chris Alexander and Ian Goldberg
+* [Off-the-Record Communication,
+or, Why Not To Use PGP]
+
+
+Our WPES 2004 paper
+Our WPES presentation (Powerpoint)
+Our WPES presentation (PDF)
+Our CodeCon presentation (PDF)
+
 ## The team
 
 ## Planning
