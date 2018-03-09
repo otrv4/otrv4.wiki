@@ -21,5 +21,5 @@
 * Interative AKE
   - happens when both initiator and receiver are online.
 
-* Non-interactively AKE
+* Non-interactive AKE
   - happens when the initiator is offline and the receiver is online.
