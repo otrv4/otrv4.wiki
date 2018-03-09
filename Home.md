@@ -23,6 +23,10 @@ Here some papers and links describing OTR:
 
 ## The team
 
+We are a team of very diverse people. 
+
+We meet weekly over video at Friday at 2pm UTC.
+
 ## Planning
 
 ## Collaborate
