@@ -4,7 +4,7 @@ Welcome to OTRv4!
 
 This is the place where the team keeps notes.
 
-## What is OTRv4
+## What is OTRv4?
 
 OTRv4 is the version 4 of the OTR protocol. OTR cryptographic protocol that provides encryption for instant messaging conversations.
 
@@ -29,4 +29,8 @@ We meet weekly over video at Friday at 2pm UTC.
 
 ## Planning
 
+For a whole overview of all the things that this project comprises, please go [here](https://github.com/orgs/otrv4/projects/1)
+
 ## Collaborate
+
+Everyone can collaborate with comments, reviews and suggestions to the protocol. Everyone is welcome!
