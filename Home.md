@@ -8,6 +8,8 @@ This is the place where the team keeps notes.
 
 OTRv4 is the version 4 of the OTR protocol. OTR cryptographic protocol that provides encryption for instant messaging conversations.
 
+The conversation and need for having a 4th version of OTR started at a meeting people had in Valencia, Spain at the IFF (some notes are [here](https://lists.cypherpunks.ca/pipermail/otr-dev/2016-March/002447.html)). A version of this protocol has already been reviewed as mentioned [here](https://lists.cypherpunks.ca/pipermail/otr-dev/2016-December/002502.html).
+
 Here some papers and links describing OTR:
 
 * [The official website](https://otr.cypherpunks.ca/)
