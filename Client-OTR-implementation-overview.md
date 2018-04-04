@@ -12,7 +12,7 @@ See also the [otr.im client list](https://otr.im/clients.html), [otr.cypherpunks
 | [Conversations](https://github.com/siacs/Conversations) | native | otr4j (?) | |
 | [CoyIM](https://coy.im/) | native | otr3-go | |
 | [Gajim ](https://gajim.org/) | [gotr plugin](https://dev.gajim.org/gajim/gajim-plugins/wikis/OffTheRecordPlugin) | potr | |
-| [Irssi](https://irssi.org/) | [Irssi-otr Plugin](https://github.com/cryptodotis/irssi-otr) | libotr | [Should get merged into core soon](https://github.com/irssi/irssi/issues/196) |
+| [Irssi](https://irssi.org/) | [Irssi-otr Plugin](https://github.com/cryptodotis/irssi-otr) | libotr | [Merged into core, will be available next release after 1.1.1](https://github.com/irssi/irssi/issues/196) |
 | [Pidgin](https://www.pidgin.im/) | [Pidgin OTR plugin](https://bugs.otr.im/plugins/pidgin-otr) | libotr |
 | [Profanity](http://www.profanity.im/otr.html) | native | libotr | | 
 | [Weechat](https://weechat.org/) | [weechat-otr](https://github.com/mmb/weechat-otr) | potr | |
