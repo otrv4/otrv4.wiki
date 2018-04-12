@@ -25,7 +25,7 @@ Here some papers and links describing OTR:
 
 We are a team of very diverse people. 
 
-We meet weekly over video: Friday at 2pm UTC.
+We meet weekly over video: Monday at 5pm UTC.
 
 ## Planning
 
