@@ -26,3 +26,4 @@ See also the [otr.im client list](https://otr.im/clients.html), [otr.cypherpunks
 | [otr3-go](https://github.com/coyim/otr3) | Golang | up to OTRv3 | "Implements feature parity with libotr 4.1.0." |
 | [otr4j](https://github.com/otr4j/otr4j) | Java | up to OTRv3 | |
 | [pure python otr (potr)](https://github.com/python-otr/pure-python-otr) | Python | OTRv2 | [potr CHANGELOG](https://github.com/python-otr/pure-python-otr/blob/master/CHANGELOG#L11) talks about `work towards supporting OTRv3. no instance tag support yet`. [Issue for implementing OTRv3 instance tags shows no progress since 5 years](https://github.com/python-otr/pure-python-otr/issues/28). [Post from POTR maintainer doesn't give not much hope about the state of POTR](https://lists.cypherpunks.ca/pipermail/otr-dev/2018-March/002522.html) |
+| [ocaml-otr](https://github.com/hannesm/ocaml-otr) | OCaml | up to OTRv3 | |
