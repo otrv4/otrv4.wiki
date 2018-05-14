@@ -29,7 +29,7 @@ We meet weekly over video: Monday at 5pm UTC.
 
 ## Planning
 
-For a whole overview of all the things that this project comprises, please go [here](https://github.com/orgs/otrv4/projects/1)
+For a whole overview of all the things that this project comprises, please go [here](https://github.com/orgs/otrv4/projects/1).
 
 ## Collaborate
 
