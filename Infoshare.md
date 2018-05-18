@@ -12,3 +12,4 @@ We meet weekly!
 
 - Randomness in C.
 - Booleans in C.
+- Hash tables/dictionaries in C.
