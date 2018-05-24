@@ -31,6 +31,17 @@ We meet weekly over video: Monday at 5pm UTC.
 
 For a whole overview of all the things that this project comprises, please go [here](https://github.com/orgs/otrv4/projects/1).
 
+For the OTRv4 spec, you have two planning walls:
+
+1. [Revision 2 of the OTRv4 spec](https://github.com/otrv4/otrv4/projects/1)
+2. [-In progress - Revision 3 of the OTRv4 spec](https://github.com/otrv4/otrv4/projects/3)
+
+For libotr-ng, you have two planning walls:
+
+1. [Libotr-ng API](https://github.com/otrv4/libotr-ng/projects/3)
+2. [Full OTRv4 implementation](https://github.com/otrv4/libotr-ng/projects/2)
+
+
 ## Collaborate
 
 Everyone can collaborate with comments, reviews and suggestions to the protocol. Everyone is welcome!
