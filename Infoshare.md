@@ -3,6 +3,7 @@ We meet weekly!
 ## Past Topics:
 
 - Scope in C.
+- Hash tables/dictionaries in C.
 
 ## Next Topic:
 
@@ -12,4 +13,3 @@ We meet weekly!
 
 - Randomness in C.
 - Booleans in C.
-- Hash tables/dictionaries in C.
