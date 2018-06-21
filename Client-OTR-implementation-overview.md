@@ -24,7 +24,9 @@ See also the [otr.im client list](https://otr.im/clients.html), [otr.cypherpunks
 | ------ | ------ | ---------------- | ----- |
 | [Conversations](https://github.com/siacs/Conversations) | native | otr4j (?) | Conversations 2.0 dropped OTR support |
 | [Gajim ](https://gajim.org/) | [gotr plugin](https://dev.gajim.org/gajim/gajim-plugins/wikis/OffTheRecordPlugin) | potr | Gajim 1.0 dropped OTR support | 
-| [Yaxim](https://github.com/pfleidi/yaxim) Android client | | | Never supported OTR | 
+| [Yaxim](https://github.com/pfleidi/yaxim) Android client | | | [Never supported OTR](https://github.com/pfleidi/yaxim/issues/82) | 
+
+
 # OTR libraries
 
 | Library | Language | OTR Versions | Etc |
