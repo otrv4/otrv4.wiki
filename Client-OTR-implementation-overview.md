@@ -2,21 +2,26 @@ This page tries to give a rough overview of the OTR implementation and version f
 It's meant to help debugging of OTR problems. Hopefully it shows soon OTRv4 implementations as well.
 See also the [otr.im client list](https://otr.im/clients.html), [otr.cypherpunks.ca client list](https://otr.cypherpunks.ca/software.php) or the [wikipedia otr client list](https://en.wikipedia.org/wiki/Off-the-Record_Messaging#Client_support) for available clients.
 
-# Clients
+# XMPP Clients with OTR support
 
 | Client | Plugin | OTR implementation | Etc | 
 | ------ | ------ | ---------------- | ----- |
 | [Adium](https://adium.im) | native | ??? | Doesn't support SMP |
 | [Chatsecure](https://github.com/guardianproject/chatsecureandroid) | native | otr4j |  |
 | [Bitlbee](https://www.bitlbee.org) | [bitlbee-otr](https://wiki.bitlbee.org/bitlbee-otr) | libotr | |
-| [Conversations](https://github.com/siacs/Conversations) | native | otr4j (?) | |
 | [CoyIM](https://coy.im/) | native | otr3-go | |
-| [Gajim ](https://gajim.org/) | [gotr plugin](https://dev.gajim.org/gajim/gajim-plugins/wikis/OffTheRecordPlugin) | potr | Does not support instance tags|
 | [Irssi](https://irssi.org/) | [Irssi-otr Plugin](https://github.com/cryptodotis/irssi-otr) | libotr | [Merged into core, will be available next release after 1.1.1](https://github.com/irssi/irssi/issues/196) |
 | [Pidgin](https://www.pidgin.im/) | [Pidgin OTR plugin](https://bugs.otr.im/plugins/pidgin-otr) | libotr |
+| [Poezio](https://poez.io/en/) console client |  native | potr | |
 | [Profanity](http://www.profanity.im/otr.html) | native | libotr | | 
 | [Weechat](https://weechat.org/) | [weechat-otr](https://github.com/mmb/weechat-otr) | potr | |
+| [Yaxim](https://github.com/pfleidi/yaxim) Android client | 
 | [Zom for Android](https://github.com/zom/zom-android) | native | otr4j | [UX-focused Fork of Chatsecure](https://chatsecure.org/blog/chatsecure-conversations-zom/) |
+
+# XMPP clients without OTR support
+
+| [Conversations](https://github.com/siacs/Conversations) | native | otr4j (?) | Conversations 2.0 dropped OTR support |
+| [Gajim ](https://gajim.org/) | [gotr plugin](https://dev.gajim.org/gajim/gajim-plugins/wikis/OffTheRecordPlugin) | potr | Gajim 1.0 dropped OTR support | 
 
 # OTR libraries
 
