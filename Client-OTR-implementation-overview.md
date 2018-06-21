@@ -15,6 +15,7 @@ See also the [otr.im client list](https://otr.im/clients.html), [otr.cypherpunks
 | [Poezio](https://poez.io/en/) console client |  native | potr | |
 | [Profanity](http://www.profanity.im/otr.html) | native | libotr | | 
 | [PSI](https://psi-im.org/) | [otrplugin](https://github.com/psi-im/plugins/tree/master/generic/otrplugin) | libotr | |
+| [Spark](https://www.igniterealtime.org/projects/spark/) | [native](https://issues.igniterealtime.org/browse/SPARK-884)| otr4j | [OTR plugin is currently very dated and should be updated. Jitsi currently has the otr4j library at ver 0.22, while spark uses 0.09.](https://issues.igniterealtime.org/browse/SPARK-1725) |
 | [Weechat](https://weechat.org/) | [weechat-otr](https://github.com/mmb/weechat-otr) | potr | |
 | [Zom for Android](https://github.com/zom/zom-android) | native | otr4j | [UX-focused Fork of Chatsecure](https://chatsecure.org/blog/chatsecure-conversations-zom/) |
 
@@ -24,7 +25,7 @@ See also the [otr.im client list](https://otr.im/clients.html), [otr.cypherpunks
 | ------ | ------ | ---------------- | ----- |
 | [Conversations](https://github.com/siacs/Conversations) | native | otr4j (?) | Conversations 2.0 dropped OTR support |
 | [Gajim ](https://gajim.org/) | [gotr plugin](https://dev.gajim.org/gajim/gajim-plugins/wikis/OffTheRecordPlugin) | potr | Gajim 1.0 dropped OTR support | 
-| [Yaxim](https://github.com/pfleidi/yaxim) Android client | smack | | [Never supported OTR](https://github.com/pfleidi/yaxim/issues/82) | 
+| [Yaxim](https://github.com/pfleidi/yaxim) Android client | | | [Never supported OTR](https://github.com/pfleidi/yaxim/issues/82) | 
 
 
 # OTR libraries
@@ -36,7 +37,6 @@ See also the [otr.im client list](https://otr.im/clients.html), [otr.cypherpunks
 | [otr4j](https://github.com/otr4j/otr4j) | Java | up to OTRv3 | |
 | [pure python otr (potr)](https://github.com/python-otr/pure-python-otr) | Python | OTRv2 | [potr CHANGELOG](https://github.com/python-otr/pure-python-otr/blob/master/CHANGELOG#L11) talks about `work towards supporting OTRv3. no instance tag support yet`. [Issue for implementing OTRv3 instance tags shows no progress since 5 years](https://github.com/python-otr/pure-python-otr/issues/28). [Post from POTR maintainer doesn't give not much hope about the state of POTR](https://lists.cypherpunks.ca/pipermail/otr-dev/2018-March/002522.html) |
 | [ocaml-otr](https://github.com/hannesm/ocaml-otr) | OCaml | up to OTRv3 | |
-| [smack](https://github.com/igniterealtime/Smack) xmpp client lib | Java | [To be investigated](https://issues.igniterealtime.org/browse/SPARK-884) |
 
 TODO: add which capabilities are missing
 TODO: add fingerprints problems
