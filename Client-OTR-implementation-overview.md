@@ -14,8 +14,8 @@ See also the [otr.im client list](https://otr.im/clients.html), [otr.cypherpunks
 | [Pidgin](https://www.pidgin.im/) | [Pidgin OTR plugin](https://bugs.otr.im/plugins/pidgin-otr) | libotr |
 | [Poezio](https://poez.io/en/) console client |  native | potr | |
 | [Profanity](http://www.profanity.im/otr.html) | native | libotr | | 
+| [PSI](https://psi-im.org/) | [otrplugin](https://github.com/psi-im/plugins/tree/master/generic/otrplugin) | libotr | |
 | [Weechat](https://weechat.org/) | [weechat-otr](https://github.com/mmb/weechat-otr) | potr | |
-| [Yaxim](https://github.com/pfleidi/yaxim) Android client | 
 | [Zom for Android](https://github.com/zom/zom-android) | native | otr4j | [UX-focused Fork of Chatsecure](https://chatsecure.org/blog/chatsecure-conversations-zom/) |
 
 # XMPP clients without OTR support
@@ -24,7 +24,7 @@ See also the [otr.im client list](https://otr.im/clients.html), [otr.cypherpunks
 | ------ | ------ | ---------------- | ----- |
 | [Conversations](https://github.com/siacs/Conversations) | native | otr4j (?) | Conversations 2.0 dropped OTR support |
 | [Gajim ](https://gajim.org/) | [gotr plugin](https://dev.gajim.org/gajim/gajim-plugins/wikis/OffTheRecordPlugin) | potr | Gajim 1.0 dropped OTR support | 
-
+| [Yaxim](https://github.com/pfleidi/yaxim) Android client | | | Never supported OTR | 
 # OTR libraries
 
 | Library | Language | OTR Versions | Etc |
