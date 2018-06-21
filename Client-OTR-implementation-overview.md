@@ -13,7 +13,7 @@ See also the [otr.im client list](https://otr.im/clients.html), [otr.cypherpunks
 | [Irssi](https://irssi.org/) | [Irssi-otr Plugin](https://github.com/cryptodotis/irssi-otr) | libotr | [Merged into core, will be available next release after 1.1.1](https://github.com/irssi/irssi/issues/196) |
 | [Jitsi](https://jitsi.org/) | native ? | otr4j | |
 | [Pidgin](https://www.pidgin.im/) | [Pidgin OTR plugin](https://bugs.otr.im/plugins/pidgin-otr) | libotr |
-| [Pix-Art Messenger](https://jabber.pix-art.de/) (Android, fork of Converstations) | native | otr4j (?) | |
+| [Pix-Art Messenger](https://jabber.pix-art.de/) (Android, fork of Converstations) | native | otr4j | |
 | [Poezio](https://poez.io/en/) console client |  native | potr | |
 | [Profanity](http://www.profanity.im/otr.html) | native | libotr | | 
 | [PSI](https://psi-im.org/) | [otrplugin](https://github.com/psi-im/plugins/tree/master/generic/otrplugin) | libotr | |
@@ -26,7 +26,7 @@ See also the [otr.im client list](https://otr.im/clients.html), [otr.cypherpunks
 
 | Client | Plugin | OTR implementation | Etc | 
 | ------ | ------ | ---------------- | ----- |
-| [Conversations](https://github.com/siacs/Conversations) | native | otr4j (?) | Conversations 2.0 dropped OTR support |
+| [Conversations](https://github.com/siacs/Conversations) | native | otr4j | Conversations 2.0 dropped OTR support |
 | [Gajim ](https://gajim.org/) | [gotr plugin](https://dev.gajim.org/gajim/gajim-plugins/wikis/OffTheRecordPlugin) | potr | Gajim 1.0 dropped OTR support | 
 | [Yaxim](https://github.com/pfleidi/yaxim) Android client | | | [Never supported OTR](https://github.com/pfleidi/yaxim/issues/82) | 
 
