@@ -18,6 +18,7 @@ See also the [otr.im client list](https://otr.im/clients.html), [otr.cypherpunks
 | [PSI](https://psi-im.org/) | [otrplugin](https://github.com/psi-im/plugins/tree/master/generic/otrplugin) | libotr | |
 | [Spark](https://www.igniterealtime.org/projects/spark/) | [native](https://issues.igniterealtime.org/browse/SPARK-884)| otr4j | [OTR plugin is currently very dated and should be updated. Jitsi currently has the otr4j library at ver 0.22, while spark uses 0.09.](https://issues.igniterealtime.org/browse/SPARK-1725) |
 | [Weechat](https://weechat.org/) | [weechat-otr](https://github.com/mmb/weechat-otr) | potr | |
+| [Xabber](https://www.xabber.com/) (Android) | native | otr4j | |
 | [Zom for Android](https://github.com/zom/zom-android) | native | otr4j | [UX-focused Fork of Chatsecure](https://chatsecure.org/blog/chatsecure-conversations-zom/) |
 
 # XMPP clients without OTR support
