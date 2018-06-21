@@ -20,6 +20,8 @@ See also the [otr.im client list](https://otr.im/clients.html), [otr.cypherpunks
 
 # XMPP clients without OTR support
 
+| Client | Plugin | OTR implementation | Etc | 
+| ------ | ------ | ---------------- | ----- |
 | [Conversations](https://github.com/siacs/Conversations) | native | otr4j (?) | Conversations 2.0 dropped OTR support |
 | [Gajim ](https://gajim.org/) | [gotr plugin](https://dev.gajim.org/gajim/gajim-plugins/wikis/OffTheRecordPlugin) | potr | Gajim 1.0 dropped OTR support | 
 
