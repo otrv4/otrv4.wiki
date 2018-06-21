@@ -11,6 +11,7 @@ See also the [otr.im client list](https://otr.im/clients.html), [otr.cypherpunks
 | [Bitlbee](https://www.bitlbee.org) | [bitlbee-otr](https://wiki.bitlbee.org/bitlbee-otr) | libotr | |
 | [CoyIM](https://coy.im/) | native | otr3-go | |
 | [Irssi](https://irssi.org/) | [Irssi-otr Plugin](https://github.com/cryptodotis/irssi-otr) | libotr | [Merged into core, will be available next release after 1.1.1](https://github.com/irssi/irssi/issues/196) |
+| [Jitsi](https://jitsi.org/) | native ? | otr4j | |
 | [Pidgin](https://www.pidgin.im/) | [Pidgin OTR plugin](https://bugs.otr.im/plugins/pidgin-otr) | libotr |
 | [Poezio](https://poez.io/en/) console client |  native | potr | |
 | [Profanity](http://www.profanity.im/otr.html) | native | libotr | | 
