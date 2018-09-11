@@ -12,6 +12,7 @@ See also the [otr.im client list](https://otr.im/clients.html), [otr.cypherpunks
 | [Conversations Legacy](https://f-droid.org/en/packages/eu.siacs.conversations.legacy/) (Android, based on Converstations 1.23.x branch) | native | otr4j | |
 | [CoyIM](https://coy.im/) | native | otr3-go | |
 | [Irssi](https://irssi.org/) | [Irssi-otr Plugin](https://github.com/cryptodotis/irssi-otr) | libotr | [Merged into core, will be available next release after 1.1.1](https://github.com/irssi/irssi/issues/196) |
+| [Jackline](https://github.com/hannesm/jackline) | native | ocaml-otr | |
 | [Jitsi](https://jitsi.org/) | native ? | otr4j | |
 | [Pidgin](https://www.pidgin.im/) | [Pidgin OTR plugin](https://bugs.otr.im/plugins/pidgin-otr) | libotr |
 | [Pix-Art Messenger](https://jabber.pix-art.de/) (Android, fork of Converstations) | native | otr4j | |
