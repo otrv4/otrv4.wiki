@@ -46,5 +46,3 @@ See also the [otr.im client list](https://otr.im/clients.html), [otr.cypherpunks
 | [Off-the Record Messaging Protocol in JavaScript](https://github.com/arlolra/otr) | Javascript | up to OTRv3 | This library hasn't been properly vetted by security researchers. |
 
 
-TODO: add fingerprints problems
-
