@@ -1,3 +1,5 @@
+Note: This current list is not constantly maintained and will not be.
+
 This page tries to give a rough overview of the OTR implementation and version for different clients.
 It's meant to help debugging of OTR problems. Hopefully it shows soon OTRv4 implementations as well.
 See also the [otr.im client list](https://otr.im/clients.html), [otr.cypherpunks.ca client list](https://otr.cypherpunks.ca/software.php) or the [wikipedia otr client list](https://en.wikipedia.org/wiki/Off-the-Record_Messaging#Client_support) for available clients.
