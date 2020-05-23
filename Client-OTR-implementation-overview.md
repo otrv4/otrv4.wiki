@@ -18,8 +18,8 @@ See also the [otr.im client list](https://otr.im/clients.html), [otr.cypherpunks
 | [Pix-Art Messenger](https://jabber.pix-art.de/) (Android, fork of Converstations) | native | otr4j | |
 | [Poezio](https://poez.io/en/) console client |  native | potr | [OTR status in poezio](https://lab.louiz.org/poezio/poezio/issues/3399) |
 | [Profanity](http://www.profanity.im/otr.html) | native | libotr | | 
-| [PSI](https://psi-im.org/) | [otrplugin](https://github.com/psi-im/plugins/tree/master/generic/otrplugin) | libotr | |
-| [PSI+](https://psi-plus.com/) | [otrplugin](https://github.com/psi-plus/psi-plus-snapshots/tree/master/src/plugins/generic/otrplugin) | libotr | |
+| [Psi](https://psi-im.org/) | [otrplugin](https://github.com/psi-im/plugins/tree/master/generic/otrplugin) | libotr | |
+| [Psi+](https://psi-plus.com/) | [otrplugin](https://github.com/psi-plus/psi-plus-snapshots/tree/master/src/plugins/generic/otrplugin) | libotr | |
 | [Spark](https://www.igniterealtime.org/projects/spark/) | [native](https://issues.igniterealtime.org/browse/SPARK-884)| otr4j | [OTR plugin is currently very dated and should be updated. Jitsi currently has the otr4j library at ver 0.22, while spark uses 0.09.](https://issues.igniterealtime.org/browse/SPARK-1725) |
 | [Weechat](https://weechat.org/) | [weechat-otr](https://github.com/mmb/weechat-otr) | potr | |
 | [Xabber](https://www.xabber.com/) (Android) | native | otr4j | |
